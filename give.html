@@ -28,9 +28,18 @@ h1, h2, h3, h4 { font-family: 'Montserrat', Helvetica, Arial, sans-serif; color:
 
 
 /* Header banner — matches SLBC's dark overlay style */
-.header-banner {   background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('images/slbc_hero_optimized.jpg') center 80% / cover no-repeat;
-  color: #fff; text-align: center; padding: 60px 24px 48px; position: relative;
-}
+.header-banner {
+  /* December: Taylor's Christmas Offering graphic replaces the church photo (Mark, Dec 2).
+     January: restore the church photo line below, delete the navy background line, and remove .dec-hero. */
+  /* background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('images/slbc_hero_optimized.jpg') center 80% / cover no-repeat; */
+  background: #0e1531;
+  color: #fff; text-align: center; padding: 28px 24px 44px; position: relative; }
+.dec-hero { background: #1b2141; text-align: center; line-height: 0; }
+.dec-hero img { width: 100%; max-width: 980px; height: auto; display: inline-block; }
+/* December only: hide the heading and Malachi verse so Give Online Now sits right under the graphic.
+   These rules only apply while .dec-hero is on the page, so removing .dec-hero in January brings them back. */
+.dec-hero + .header-banner h1, .dec-hero + .header-banner p { display: none; }
+.dec-hero + .header-banner { padding: 18px 24px 22px; }
 .header-banner h1 { font-size: 36px; font-weight: 700; margin-bottom: 12px; color: #fff; }
 .header-banner p { font-size: 16px; opacity: 0.9; max-width: 600px; margin: 0 auto 24px; font-weight: 400; }
 
@@ -362,6 +371,7 @@ section.alt-bg { background: var(--light-bg); }
   .goal-text { text-align: center; }
   .goal-amounts { flex-direction: column; align-items: center; gap: 4px; }
   .goal-actions { justify-content: center; }
+  .goal-text .goal-sub { text-align: left; }
 }
 
 /* GitHub preview only */
@@ -388,6 +398,7 @@ section.alt-bg { background: var(--light-bg); }
 
 <!-- -->
 
+<div class="dec-hero"><img src="images/christmas-offering-hero.jpg" alt="Christmas Offering: Prepare the Way. Goal: $1,000,000"></div>
 <div class="header-banner">
 <h1>Experience the Power, Impact, and Joy of Generosity</h1>
 <p style="font-style:italic;">“Bring the whole tithe into the storehouse… Test me in this,” says the Lord Almighty, “and see if I will not throw open the floodgates of heaven and pour out so much blessing that there will not be room enough to store it.”</p>
@@ -411,7 +422,7 @@ section.alt-bg { background: var(--light-bg); }
 </div>
 <div class="goal-text">
 <h2>Year-End Giving Goal</h2>
-<p class="goal-sub">Together, we are trusting God for $1,000,000 in year-end giving. This goal helps us grow our ministry, including new classes, and care for our campus so critical maintenance is not put off.</p>
+<p class="goal-sub">The call of Advent is to prepare the way of the Lord and make space for what God is about to do. God is already on the move, blessing us with thriving ministries, and He has positioned us for continued growth with nearly 50% expansion of discipleship space by the end of next year. Reaching our December goal will clear the runway for tomorrow's harvest, ensuring that our ministries are properly resourced to welcome the people God is bringing through our doors.</p>
 <div class="goal-amounts">
 <div class="goal-raised">$0 <span>given so far</span></div>
 <div class="goal-target">Goal: $1,000,000</div>
@@ -582,7 +593,7 @@ section.alt-bg { background: var(--light-bg); }
 </div>
 <details class="faq-item">
 <summary>Is my gift tax-deductible?</summary>
-<p>Yes. Sugar Land Baptist Church is a 501(c)(3) nonprofit organization. All gifts are tax-deductible to the extent allowed by law. You'll receive an annual giving statement each January for your records.</p>
+<p>Yes. Sugar Land Baptist Church is a 501(c)(3) nonprofit organization. All gifts are tax-deductible to the extent allowed by law. Your giving statement is available anytime in your Church Community Builder (CCB) account (see below).</p>
 </details>
 <details class="faq-item">
 <summary>How do I set up recurring giving?</summary>
@@ -601,8 +612,8 @@ section.alt-bg { background: var(--light-bg); }
 <p>Sugar Land Baptist Church<br/>16755 Southwest Freeway<br/>Sugar Land, TX 77479<br/><br/>Make checks payable to "Sugar Land Baptist Church." Include your desired designation in the memo line.</p>
 </details>
 <details class="faq-item">
-<summary>How can I get a copy of my giving history?</summary>
-<p>Log into your PushPay account to view your full giving history anytime. Annual statements are also mailed each January. Contact the church office if you need assistance.</p>
+<summary>How do I get my giving statement?</summary>
+<p>Giving Statements are available at any time through your account in Church Community Builder (CCB). If you haven't already set up your CCB account, <a href="https://sugarlandbaptist.ccbchurch.com/goto/login" target="_blank" rel="noopener">click here</a>.</p>
 </details>
 <details class="faq-item">
 <summary>How do I stop receiving mailing envelopes?</summary>
